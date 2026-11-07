@@ -1,6 +1,5 @@
 # Brazilian E-commerce Platform: Advanced Data Engineering & Star Schema Warehousing
-**By:** Jasfher Pantoja  
-**Role:** Data Engineer / Database Architect  
+**By:** Jasfher Pantoja   
 **Tools:** MySQL
 
  (Advanced ETL, Data Modeling, Schema Design)
