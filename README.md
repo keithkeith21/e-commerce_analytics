@@ -103,7 +103,7 @@ ORDER BY usage_count DESC;
 ```sql
 SELECT
     c.customer_state,
-    COUNT(f.order_id) AS total_orders,
+    COUNT(DISTINCT f.order_id) AS total_orders,
     SUM(f.price) AS total_sales
 FROM fact_sales f
 JOIN dim_customers c ON f.customer_id = c.customer_id
