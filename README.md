@@ -2,8 +2,7 @@
 
 **By:** Jasfher Pantoja
 
-**Tools:** MySQL (Advanced ETL, Data Modeling, Schema Design)
-
+**Tools:** MySQL (Data Cleaning, ETL, Star Schema Modeling)
 ---
 
 ## 1. Project Overview
